@@ -127,3 +127,7 @@ Chọn hình theo quan hệ dữ liệu, luân phiên họ bố cục, không l�
 ## Ảnh workflow và chart ít điểm (chốt 28/12/2026)
 
 Trang phân ngành/doanh nghiệp có quy trình vận hành thật dùng dải ảnh workflow 4–5 bước kiểu TED, caption hành động + hệ quả kinh tế, bằng chứng số phía dưới; trần A+ tối đa 10 trang workflow ngoài bìa (lõi 8 + 2 điều kiện đạt chuẩn). Cấm ảnh ở tóm tắt/vĩ mô/dự phóng/định giá/rủi ro/dashboard/giả định chưa xác minh, cấm thumbnail/panorama mỏng/logo trên ảnh/lặp ảnh bìa. Cấm dumbbell/slope 1–2 điểm và panel dưới 4 điểm chiếm quá 25% trang; thay bằng cơ cấu 100%, lợi nhuận→dòng tiền, waterfall, doanh thu×biên, cơ cấu đóng góp, đường cong độ nhạy. Bản đồ động lực mỗi doanh nghiệp một họ sơ đồ riêng, phễu sai tỷ lệ thay bằng bậc thang truyền dẫn.
+
+## QA chồng chữ, dumbbell trải rộng và chart giàu thông tin (chốt 28/12/2026)
+
+Vùng bằng chứng dưới dải ảnh workflow là cụm lỗi chồng chữ hệ thống: helper phải thích ứng chiều cao panel thật, nhãn tách vùng khỏi tiêu đề/thanh/điểm/caption, chú giải cơ cấu đủ mọi thành phần kể cả đoạn nhỏ. Dumbbell còn giữ trải toàn chiều rộng panel, điểm/nhãn lớn, chênh ở giữa, không co cụm. Đường/slope ít điểm thay bằng cột mốc kèm độ dốc, chênh từng bước và hệ quả; thanh doanh thu khác thang EBIT trình bày kèm EBIT và biên suy ra, không để thanh cụt. QA mắt từng trang sửa + contact sheet toàn bộ; còn nhãn chồng, bị cắt hoặc thiếu chú giải là lỗi chặn xuất.

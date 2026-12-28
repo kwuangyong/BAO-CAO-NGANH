@@ -133,3 +133,7 @@ Kết luận: hệ tiêu chuẩn đủ sẵn sàng để áp dụng mặc địn
 ## Ảnh workflow và chart ít điểm (chốt 28/12/2026)
 
 Trang phân ngành/doanh nghiệp có quy trình vận hành thật dùng dải ảnh workflow 4–5 bước kiểu TED, caption hành động + hệ quả kinh tế, bằng chứng số phía dưới; trần A+ tối đa 10 trang workflow ngoài bìa (lõi 8 + 2 điều kiện đạt chuẩn). Cấm ảnh ở tóm tắt/vĩ mô/dự phóng/định giá/rủi ro/dashboard/giả định chưa xác minh, cấm thumbnail/panorama mỏng/logo trên ảnh/lặp ảnh bìa. Cấm dumbbell/slope 1–2 điểm và panel dưới 4 điểm chiếm quá 25% trang; thay bằng cơ cấu 100%, lợi nhuận→dòng tiền, waterfall, doanh thu×biên, cơ cấu đóng góp, đường cong độ nhạy. Bản đồ động lực mỗi doanh nghiệp một họ sơ đồ riêng, phễu sai tỷ lệ thay bằng bậc thang truyền dẫn.
+
+## QA chồng chữ và chart ít điểm (chốt 28/12/2026)
+
+Trang workflow phải QA riêng vùng bằng chứng dưới dải ảnh vì panel thấp gây chồng nhãn hệ thống; chú giải cơ cấu đủ mọi thành phần. Dumbbell trải toàn chiều rộng panel, điểm/nhãn lớn, chênh ở giữa. Đường/slope ít điểm thay bằng cột mốc + độ dốc/chênh + hệ quả; thanh khác thang trình bày kèm biên suy ra. Còn nhãn chồng, bị cắt hoặc thiếu chú giải là lỗi chặn xuất.
