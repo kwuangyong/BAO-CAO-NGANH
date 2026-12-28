@@ -700,3 +700,9 @@ Mặc định trang luận điểm viết theo hướng tích cực dứt khoát
 ### Sản phẩm cuối sạch
 
 - Báo cáo cuối là sản phẩm hoàn chỉnh: chỉ chứa nội dung đầu tư và trình bày đã chốt. Không ghi lý do chọn bố cục, phản biện nội bộ, điểm chấm hay quá trình làm việc vào báo cáo; các nội dung đó, nếu cần, nằm ở biên bản markdown riêng ngoài báo cáo.
+
+### Font chữ và mạch tích cực / rủi ro riêng (chốt 28/12/2026)
+
+- Toàn bộ text báo cáo dùng **Arial thật** (Regular, Bold, Italic, Bold Italic), gồm bìa, mục lục, heading, thân bài, bảng, biểu đồ và chú thích. Ngoại lệ duy nhất: wordmark **ASEAN SECURITIES** trong logo giữ serif vàng đồng theo nhận diện. Không gọi Liberation Sans, DejaVu Sans hay font tương thích metric là Arial; máy chưa có Arial thật thì cài từ nguồn hợp lệ và kiểm tra tên font trong PDF trước khi xuất. Đổi font phải QA lại toàn bộ trang vì metric thay đổi có thể gây tràn/chồng chữ.
+- Luôn đưa **đánh giá tích cực ở phần phân tích chính**: bìa, tóm tắt, mục lục, title và thân phân tích giữ mạch cơ hội, cơ chế kiếm tiền, động lực và bằng chứng, với điều kiện đúng mức bằng chứng gốc, không làm mềm giả thuyết hay giới hạn trọng yếu.
+- **Rủi ro để riêng sang một mục khác biệt rõ**: rủi ro, không chắc chắn, điều kiện vô hiệu và ngưỡng bác bỏ tập trung ở mục rủi ro riêng cùng phụ lục ngưỡng kiểm chứng, nhận diện thị giác khác phần chính (nhãn mục rõ, màu đỏ/cam ngữ nghĩa, bảng ngưỡng/dấu hiệu/hành động). Không trộn rủi ro thành title, mục lục, bìa hay tóm tắt; số liệu bất lợi trọng yếu vẫn ghi đúng ở bằng chứng và điều kiện của luận điểm.
