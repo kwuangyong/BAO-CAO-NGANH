@@ -269,3 +269,11 @@
 ## Ma trận thật hai trục (chốt 28/12/2026)
 
 Trang gọi là ma trận phải là ma trận thật: hai trục có tên, đơn vị và thang rõ; mỗi đối tượng có vị trí đọc được theo cả hai trục; vùng/quadrant có ngưỡng hành động; biến thứ ba mã hóa bằng kích thước/màu bong bóng kèm chú giải. Thanh điểm một trục đặt cạnh bảng giá/lợi suất không phải ma trận và bị cấm gọi là ma trận. Ma trận cơ hội đầu tư: điểm sàng lọc/chất lượng kinh doanh × lợi suất cơ sở/định giá, bong bóng theo độ sâu kịch bản thận trọng; vùng điểm cao + lợi suất dương là ưu tiên kiểm chứng, điểm cao + lợi suất mỏng là chất lượng cao nhưng định giá căng, điểm thấp/lợi suất âm là tái cấu trúc hoặc chờ bằng chứng. Bảng kèm chỉ giá cơ sở + hành động, không lặp số trên ma trận. Đối tượng thiếu một trục đặt ở làn riêng ngoài trục ghi rõ chưa có điểm; không bịa điểm, không tự chia điểm thành phần khi gốc thiếu. Ma trận phân ngành: khoảng tăng trưởng × biên/phòng thủ, đoạn khoảng đúng thang, ghi mẫu số khác và thiếu quy mô tuyệt đối. Bảng một chiều đổi tên thành bảng so sánh. QA nhãn cụm điểm gần nhau không chồng bong bóng/nhãn vùng/chú giải.
+
+
+### Nhãn dumbbell/slope/line không chồng (chốt 28/12/2026)
+
+- Dumbbell so với một mốc chung (ví dụ thị trường 13,9%): mốc chung chỉ ghi **một lần** trong chú giải kèm đường dọc xuyên suốt các hàng; điểm rỗng là mốc so sánh, điểm đặc là đối tượng, chú giải ghi rõ hai loại điểm ngay trên hình. Không lặp nhãn mốc chung ở từng hàng.
+- Giá trị đối tượng và chênh lệch đặt ở **hai cột riêng** bên phải trục, có tiêu đề cột ngắn; tuyệt đối không ghi chênh ở giữa thanh, không ghi giá trị đối tượng dưới điểm khi hàng dưới có nhãn chênh, vì ba lớp nhãn sẽ chồng nhau. Thanh chênh trải rộng trong vùng trục còn lại sau khi trừ cột giá trị/chênh.
+- Slope: nhãn chênh lệch đặt lệch khỏi giao điểm hai đường, có nền trắng tách khỏi đường; nhãn đầu/cuối tách vùng khỏi điểm. Đường/line theo kỳ: nhãn chênh từng bước có nền trắng, không chạm nhãn giá trị điểm. Thanh trước–sau/thâm nhập: nhãn mốc đầu căn phải phía trái vạch mốc, nhãn mốc sau căn trái phía phải đầu thanh, hai nhãn không chạm nhau kể cả khi khoảng cách ngắn.
+- QA dumbbell/slope/line: xem mắt ở 1920×1080 và 1280×720; còn một nhãn chồng điểm, thanh, nhãn hàng kề hoặc tiêu đề cột là lỗi chặn xuất.

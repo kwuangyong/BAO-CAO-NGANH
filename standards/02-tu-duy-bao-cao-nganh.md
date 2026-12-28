@@ -141,3 +141,8 @@ Trang workflow phải QA riêng vùng bằng chứng dưới dải ảnh vì pan
 ## Ma trận thật hai trục (chốt 28/12/2026)
 
 Trang gọi là ma trận phải là ma trận thật: hai trục có tên, đơn vị và thang rõ; mỗi đối tượng có vị trí đọc được theo cả hai trục; vùng/quadrant có ngưỡng hành động; biến thứ ba mã hóa bằng kích thước/màu bong bóng kèm chú giải. Thanh điểm một trục đặt cạnh bảng giá/lợi suất không phải ma trận và bị cấm gọi là ma trận. Ma trận cơ hội đầu tư: điểm sàng lọc/chất lượng kinh doanh × lợi suất cơ sở/định giá, bong bóng theo độ sâu kịch bản thận trọng; vùng điểm cao + lợi suất dương là ưu tiên kiểm chứng, điểm cao + lợi suất mỏng là chất lượng cao nhưng định giá căng, điểm thấp/lợi suất âm là tái cấu trúc hoặc chờ bằng chứng. Bảng kèm chỉ giá cơ sở + hành động, không lặp số trên ma trận. Đối tượng thiếu một trục đặt ở làn riêng ngoài trục ghi rõ chưa có điểm; không bịa điểm, không tự chia điểm thành phần khi gốc thiếu. Ma trận phân ngành: khoảng tăng trưởng × biên/phòng thủ, đoạn khoảng đúng thang, ghi mẫu số khác và thiếu quy mô tuyệt đối. Bảng một chiều đổi tên thành bảng so sánh. QA nhãn cụm điểm gần nhau không chồng bong bóng/nhãn vùng/chú giải.
+
+
+## Nhãn dumbbell/slope/line không chồng (chốt 28/12/2026)
+
+Dumbbell so mốc chung: mốc chung ghi một lần trong chú giải + đường dọc xuyên suốt, điểm rỗng là mốc so sánh, điểm đặc là đối tượng. Giá trị đối tượng và chênh ở hai cột riêng bên phải trục; cấm ghi chênh giữa thanh và giá trị dưới điểm vì chồng nhãn hàng kề. Slope nhãn chênh lệch giao điểm, nền trắng; line nhãn chênh từng bước nền trắng không chạm nhãn điểm; thanh trước–sau nhãn đầu căn phải trái vạch, nhãn sau căn trái phải đầu thanh. QA mắt 1920×1080 và 1280×720, còn nhãn chồng là lỗi chặn xuất.
