@@ -1,6 +1,6 @@
 # Báo cáo phân tích ngành, tài liệu tham chiếu vận hành
 
-Đọc file này khi brief là báo cáo ngành, triển vọng ngành hoặc lựa chọn cổ phiếu theo ngành. Skill dựng và research vẫn là `equity_research_infographic` dùng chung với báo cáo cổ phiếu. File này chỉ bổ sung chuỗi lập luận đặc thù của đối tượng ngành. Chuẩn đầy đủ và tự đánh giá từng tiêu chuẩn nằm ở `standards/02-tu-duy-bao-cao-nganh.md` trong repo.
+Đọc file này khi brief là báo cáo ngành, triển vọng ngành hoặc lựa chọn cổ phiếu theo ngành. Skill dựng và research vẫn là `equity_research_infographic` dùng chung với báo cáo cổ phiếu. File này chỉ bổ sung chuỗi lập luận đặc thù của đối tượng ngành. Chuẩn đầy đủ và tự đánh giá từng tiêu chuẩn nằm ở `standards/chuan-chuyen-mon.md` trong repo.
 
 ## Kiến trúc bảy lớp người dùng chốt 25/12/2026
 
@@ -71,4 +71,4 @@ Chọn hình theo quan hệ dữ liệu, luân phiên họ bố cục, không l�
 
 ## Quy chuẩn trình bày chi tiết
 
-Mở `~/workspace/custom-skills/equity_research_infographic/references/quy-chuan-trinh-bay.md` bằng `muse.read` khi dựng trang báo cáo ngành. File đó giữ chi tiết hệ bố cục X Flexible, cổng khoảng trắng, heading, thay SWOT, font theo brief, ảnh workflow và trần trang workflow, QA nhãn, ma trận thật, dumbbell và hệ reset. Trình bày lại báo cáo ngành gốc thì ánh xạ theo gốc trước khi thiết kế, đối chiếu Phần, mục con, thứ tự trang, độ phủ và parity số, mục lục khớp trang đích. Kiến trúc bảy lớp chỉ kiểm độ phủ, không ép cấu trúc làm mất nội dung gốc. Preview duyệt hướng phải gồm bộ trang đại diện khó nhất, một trang mẫu đạt không chứng minh toàn hệ đạt.
+Mở `references/quy-chuan-trinh-bay.md` trong repo này khi dựng trang báo cáo ngành. File đó giữ chi tiết hệ bố cục X Flexible, cổng khoảng trắng, heading, thay SWOT, font theo brief, ảnh workflow và trần trang workflow, QA nhãn, ma trận thật, dumbbell và hệ reset. Trình bày lại báo cáo ngành gốc thì ánh xạ theo gốc trước khi thiết kế, đối chiếu Phần, mục con, thứ tự trang, độ phủ và parity số, mục lục khớp trang đích. Kiến trúc bảy lớp chỉ kiểm độ phủ, không ép cấu trúc làm mất nội dung gốc. Preview duyệt hướng phải gồm bộ trang đại diện khó nhất, một trang mẫu đạt không chứng minh toàn hệ đạt.

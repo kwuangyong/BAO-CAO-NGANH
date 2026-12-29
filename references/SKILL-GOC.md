@@ -186,18 +186,18 @@
 
 ## Tài liệu tham chiếu
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/quy-chuan-trinh-bay.md` bằng `muse.read` khi dựng hoặc sửa trang và cần chi tiết hệ bố cục, cổng khoảng trắng, heading, thay SWOT, font, ảnh workflow, QA nhãn, ma trận, dumbbell và hệ reset.
+- Mở `references/quy-chuan-trinh-bay.md` trong repo này khi dựng hoặc sửa trang và cần chi tiết hệ bố cục, cổng khoảng trắng, heading, thay SWOT, font, ảnh workflow, QA nhãn, ma trận, dumbbell và hệ reset.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/thuat-ngu-viet-hoa.md` bằng `muse.read` khi viết chữ trên mặt báo cáo và khi QA thuật ngữ. File giữ bảng quy đổi Anh sang Việt và danh sách quét phải bằng 0.
+- Mở `references/thuat-ngu-viet-hoa.md` trong repo này khi viết chữ trên mặt báo cáo và khi QA thuật ngữ. File giữ bảng quy đổi Anh sang Việt và danh sách quét phải bằng 0.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/khung-nghien-cuu-drive-2026-12-23.md` bằng `muse.read` khi dựng khung nghiên cứu cho một mã mới.
+- Mở `references/khung-nghien-cuu-drive-2026-12-23.md` trong repo doanh nghiệp khi dựng khung nghiên cứu cho một mã mới.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/design-system-aseansc-migration-2026-12-23.md` bằng `muse.read` khi brief chạm template ASEANSC hoặc hệ thiết kế đóng gói.
+- Mở tài liệu hệ thiết kế ASEANSC trong lớp truy vết nội bộ khi brief chạm template ASEANSC hoặc hệ thiết kế đóng gói.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/he-thong-aseansc-system-pack-2026-12-23.md` bằng `muse.read` khi việc chạm kiến trúc Research AI, sản phẩm định kỳ, script hoặc video.
+- Mở tài liệu hệ thống ASEANSC trong lớp truy vết nội bộ khi việc chạm kiến trúc Research AI, sản phẩm định kỳ, script hoặc video.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/mau-chuan-dhc-v10.md` bằng `muse.read` khi dựng báo cáo doanh nghiệp sản xuất hoặc brief nhắc mẫu chuẩn giám đốc khối.
+- Mở `references/mau-chuan-dhc-v10.md` trong repo doanh nghiệp khi dựng báo cáo doanh nghiệp sản xuất hoặc brief nhắc mẫu chuẩn giám đốc khối.
 
-- Mở `~/workspace/custom-skills/equity_research_infographic/references/bao-cao-nganh.md` bằng `muse.read` khi brief là báo cáo ngành, triển vọng ngành hoặc lựa chọn cổ phiếu theo ngành. Chuẩn đầy đủ ở `standards/02-tu-duy-bao-cao-nganh.md` trên repo.
+- Mở `references/bao-cao-nganh.md` trong repo ngành khi brief là báo cáo ngành, triển vọng ngành hoặc lựa chọn cổ phiếu theo ngành. Chuẩn đầy đủ ở `standards/chuan-chuyen-mon.md` và `shared/chuan-dung-chung.md` trên repo ngành.
 
 - Đọc file gốc mà từng tài liệu tham chiếu chỉ tới khi áp dụng chi tiết, không dùng bản đúc kết thay checklist gốc. Khi tài liệu tham chiếu mâu thuẫn với brief mới nhất hay ràng buộc hiện hành trong skill này, brief và ràng buộc hiện hành thắng.

@@ -2,12 +2,17 @@
 
 ### 1. Nguồn chuẩn và thứ tự ưu tiên
 
-Nếu truy cập được GitHub, đọc repo `kwuangyong/repo chuyên ngành hoặc doanh nghiệp tương ứng`, branch `main`, đặc biệt:
+Nếu truy cập được GitHub, đọc repo `kwuangyong/BAO-CAO-NGANH`, branch `main`, đặc biệt:
 
-- `skills/equity-research-infographic/SKILL.md`
-- `skills/equity-research-infographic/references/bao-cao-nganh.md`
-- `standards/02-tu-duy-bao-cao-nganh.md`
-- các reference liên quan trong skill.
+- `prompts/MASTER-PROMPT.md`
+- `standards/chuan-chuyen-mon.md`
+- `shared/chuan-dung-chung.md`
+- `shared/kiem-chung-quy-tac-chung.md`
+- `references/quy-chuan-trinh-bay.md`
+- `references/bao-cao-nganh.md`
+- các reference liên quan còn lại trong `references/`.
+
+Cây file lịch sử còn sót trong repo (nếu có, như `skills/`, `standards/` cũ, `examples/` cũ) chỉ là tham khảo và truy vết. Khi cây lịch sử mâu thuẫn với các file hiện hành trên, các file hiện hành thắng; không tự áp Arial, palette, gạch chéo dự phóng hay bố cục cũ từ cây lịch sử.
 
 Repo là lớp truy vết phương pháp. Prompt này là bản tự chứa để vận hành ngay cả khi không truy cập được repo.
 
@@ -391,7 +396,7 @@ Báo cáo cuối chỉ chứa nội dung đầu tư và trình bày đã chốt.
 
 ### 26. Repo và cập nhật quy chuẩn
 
-Repo chuẩn: `kwuangyong/repo chuyên ngành hoặc doanh nghiệp tương ứng`, branch đích `main`.
+Repo chuẩn: `kwuangyong/BAO-CAO-NGANH`, branch đích `main`.
 
 Khi người dùng yêu cầu đẩy quy chuẩn:
 
